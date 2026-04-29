@@ -51,26 +51,27 @@ public class Controller : MonoBehaviour
     public float vida;//->1000
     void Start()
     {
-       /* vida += 19999;
+        /* vida += 19999;
 
-        vida = Mathf.Clamp(vida, 0, 100);
+         vida = Mathf.Clamp(vida, 0, 100);
 
-        Debug.Log(Mathf.Clamp(speed, 0, 100));
-        Debug.Log(Mathf.Clamp01(-1000));
+         Debug.Log(Mathf.Clamp(speed, 0, 100));
+         Debug.Log(Mathf.Clamp01(-1000));
 
-        Debug.Log(Mathf.Abs(-20));//->20
+         Debug.Log(Mathf.Abs(-20));//->20
 
 
 
-        Debug.Log(Mathf.Min(10, 30));//->10 
+         Debug.Log(Mathf.Min(10, 30));//->10 
 
-        Debug.Log(Mathf.Max(10, 30)); //->30
-        Debug.Log(Mathf.Round(5.8f));//->6
+         Debug.Log(Mathf.Max(10, 30)); //->30
+         Debug.Log(Mathf.Round(5.8f));//->6
 
-        Debug.Log(Mathf.Floor(5.99999f));//->5
-        Debug.Log(Mathf.Ceil(5.0000001f));//->6
-        Debug.Log(Mathf.Sqrt(25)); //-> 5
-        Debug.Log(Mathf.Pow(2, 3)); //-> 8   2*2*2*/
+         Debug.Log(Mathf.Floor(5.99999f));//->5
+         Debug.Log(Mathf.Ceil(5.0000001f));//->6
+         Debug.Log(Mathf.Sqrt(25)); //-> 5
+         Debug.Log(Mathf.Pow(2, 3)); //-> 8   2*2*2*/
+        
     }
 
     
