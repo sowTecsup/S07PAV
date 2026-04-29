@@ -8,7 +8,7 @@ public enum ProyectileType
     Falling
 }
 
-public class WeaponBase : MonoBehaviour
+public abstract class WeaponBase : MonoBehaviour
 {
     public int Duration;
     public ProyectileType Type;
@@ -25,6 +25,8 @@ public class WeaponBase : MonoBehaviour
     }
     void Update()
     {
+
+        //-> Undertale
         switch (Type)
         {
             case ProyectileType.None:
@@ -51,6 +53,7 @@ public class WeaponBase : MonoBehaviour
                 break;
         }
     }
+    public abstract void Excecute();
     public Vector2 randomDirection()
     {
         Vector2 randomDir = new Vector2(Random.Range( -1f,1f), Random.Range( -1f,1f) );

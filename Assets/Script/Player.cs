@@ -22,7 +22,7 @@ public class Player : BaseEntity
 
     public Vector2 MoveInput;
     public float MoveSpeed;
-
+    public WeaponBase WeaponSelection;
 
     public List<GameObject> Enemys = new();
 
